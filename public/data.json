@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12 09:00:59",
+ "generatedAt": "2026-12-13 09:00:59",
  "totals": {
   "pi": {
    "tokens": 5496325178,
@@ -16,13 +16,13 @@
    "cacheRate": 89.1
   },
   "claude": {
-   "tokens": 477225137,
-   "turns": 3350,
-   "sessions": 54,
-   "input": 6868,
-   "output": 4176544,
-   "cacheRead": 463513897,
-   "cacheWrite": 9527828,
+   "tokens": 679470661,
+   "turns": 3933,
+   "sessions": 56,
+   "input": 8064,
+   "output": 4726965,
+   "cacheRead": 663634501,
+   "cacheWrite": 11101131,
    "cacheRate": 100.0
   },
   "mem0": {
@@ -1189,6 +1189,15 @@
    "tokens": 17475299,
    "turns": 170,
    "cacheRate": 100.0
+  },
+  "2026-12-12": {
+   "input": 1196,
+   "output": 550421,
+   "cacheRead": 200120604,
+   "cacheWrite": 1573303,
+   "tokens": 202245524,
+   "turns": 583,
+   "cacheRate": 100.0
   }
  },
  "models": {
@@ -1347,10 +1356,10 @@
  },
  "claudeModels": {
   "claude-opus-5-5": {
-   "tokens": 470917287,
-   "calls": 3219,
-   "input": 6588,
-   "cacheRead": 457686109,
+   "tokens": 673162811,
+   "calls": 3802,
+   "input": 7784,
+   "cacheRead": 657806713,
    "cacheRate": 100.0
   },
   "claude-sonnet-5-5": {
