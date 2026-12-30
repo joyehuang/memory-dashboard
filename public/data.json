@@ -1,28 +1,28 @@
 {
- "generatedAt": "2026-12-30 09:00:07",
+ "generatedAt": "2026-12-31 09:01:03",
  "totals": {
   "pi": {
-   "tokens": 6309505414,
-   "cost": 4447.8434,
-   "turns": 31544,
+   "tokens": 6315032195,
+   "cost": 4451.0892,
+   "turns": 31602,
    "sessions": 228,
-   "input": 731739471,
-   "output": 13087866,
-   "cacheRead": 5479957730,
-   "reasoning": 5074992,
-   "costIn": 3866.3394,
-   "costOut": 247.6076,
-   "costCache": 106.5119,
+   "input": 731757049,
+   "output": 13113472,
+   "cacheRead": 5484438731,
+   "reasoning": 5081867,
+   "costIn": 3866.3746,
+   "costOut": 247.8636,
+   "costCache": 106.96,
    "cacheRate": 88.2
   },
   "claude": {
-   "tokens": 3135677923,
-   "turns": 18848,
+   "tokens": 3112018730,
+   "turns": 18741,
    "sessions": 239,
-   "input": 39543,
-   "output": 34596699,
-   "cacheRead": 2965651283,
-   "cacheWrite": 135390398,
+   "input": 39333,
+   "output": 34441316,
+   "cacheRead": 2942028591,
+   "cacheWrite": 135509490,
    "cacheRate": 100.0
   },
   "mem0": {
@@ -1611,18 +1611,23 @@
    "costCache": 0.7592211999999999,
    "turns": 96,
    "cacheRate": 99.6
+  },
+  "2026-12-30": {
+   "input": 17578,
+   "output": 25606,
+   "cacheRead": 4481001,
+   "cacheWrite": 1002596,
+   "reasoning": 6875,
+   "tokens": 5526781,
+   "cost": 3.2458061000000002,
+   "costIn": 0.035155999999999986,
+   "costOut": 0.25605999999999995,
+   "costCache": 0.44810010000000017,
+   "turns": 58,
+   "cacheRate": 99.6
   }
  },
  "claudeDaily": {
-  "2026-11-30": {
-   "input": 438,
-   "output": 334375,
-   "cacheRead": 38450167,
-   "cacheWrite": 701693,
-   "tokens": 39486673,
-   "turns": 216,
-   "cacheRate": 100.0
-  },
   "2026-12-01": {
    "input": 804,
    "output": 658878,
@@ -1820,6 +1825,15 @@
    "tokens": 7245525,
    "turns": 50,
    "cacheRate": 100.0
+  },
+  "2026-12-30": {
+   "input": 228,
+   "output": 178992,
+   "cacheRead": 14827475,
+   "cacheWrite": 820785,
+   "tokens": 15827480,
+   "turns": 109,
+   "cacheRate": 100.0
   }
  },
  "models": {
@@ -1912,11 +1926,11 @@
    "cacheRate": 92.1
   },
   "claude-sonnet-5-6": {
-   "tokens": 42672384,
-   "cost": 20.89356999999999,
-   "calls": 452,
-   "cacheRead": 36231080,
-   "input": 256141,
+   "tokens": 48199165,
+   "cost": 24.1393761,
+   "calls": 510,
+   "cacheRead": 40712081,
+   "input": 273719,
    "cacheRate": 99.3
   },
   "anthropic/claude-opus-5.5": {
@@ -2010,17 +2024,17 @@
  },
  "claudeModels": {
   "claude-opus-5-6": {
-   "tokens": 1688923940,
-   "calls": 10094,
-   "input": 21623,
-   "cacheRead": 1558919902,
+   "tokens": 1704751420,
+   "calls": 10203,
+   "input": 21851,
+   "cacheRead": 1573747377,
    "cacheRate": 100.0
   },
   "claude-opus-5-5": {
-   "tokens": 1443559377,
-   "calls": 8668,
-   "input": 17758,
-   "cacheRead": 1403932593,
+   "tokens": 1404072704,
+   "calls": 8452,
+   "input": 17320,
+   "cacheRead": 1365482426,
    "cacheRate": 100.0
   },
   "claude-sonnet-5-5": {
@@ -18091,6 +18105,46 @@
   {
    "date": "2026-12-29",
    "text": "21:09 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: 长跑提醒改成超过1小时的再通知我吧 ⏱ Worker 长跑进度提醒：t487 [agy] 任务：… → 答: 好，派了 t491：后台任务跑满 1 小时才提醒你。完成、卡住、失败的通知照旧。改好前可能还会按旧时间提醒一次。"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "16:43 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: 又没有新的x产出 → 答: 对，从昨晚 7 点多到现在一件新作品都没上线"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "17:45 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: [attachments] /home/joye/.pi-variants/agy/tmp/te… → 答: 开头那段听不清的已经截掉，下面是整理后的文字"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "17:52 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: [attachments] /home/joye/.pi-variants/agy/tmp/te… → 答: 用的是专门的语音识别模型 Cohere Transcribe 2.0，跑在你服务器上的 Murmur 里，不是我自己听的"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "17:54 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: [attachments] /home/joye/.pi-variants/agy/tmp/te… → 答: 派了 t495，在服务器上给阿姨单独搭一个助手"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "17:55 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: [attachments] /home/joye/.pi-variants/agy/tmp/te… → 答: 好，改成用 Telegram，不做网页了，并加上生图"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "17:59 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: 没事，你先把vps上的配置配好吧 → 答: 好，服务器这边先全部配好，不用等你的 token"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "20:55 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: 一款新的语音模型又发了, asr/tts/live, 你看一下叫什么千问qwen 4之类的 → 答: 就是它，叫 Qwen-Audio-4（千问音频 4，不是 Qwen 4），今天刚发，一共三个：IT之家报道 - ASR（听写）：支持 153 种…"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "21:52 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: 我们那个 Mermaid 不是基于 Cohere 2 吗 → 答: 对，Cohere 2 本身是非流式的，给它一段音频才返回一整段文字"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "22:07 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: 我去对比了一下qwen 3 Audio, 它也是伪流式, 伪流式的技术方案比我们更成熟. 我觉得… → 答: 交给 Claude 分析了（t496），只分析，不改代码"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "22:19 `2026-12-26T12-47-59-153Z_01a2b264-c8b1-7033-9496-412d20a8ba73.jsonl` 📌 问: Mac, 我现在就有 MacBook 给你发了消息, MacBook 为什么是离线的 → 答: 是我错了，MacBook 现在在线，我刚连上了"
   }
  ],
  "mem0Ops": {
